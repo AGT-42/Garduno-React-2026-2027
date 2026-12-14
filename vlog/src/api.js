@@ -1,13 +1,7 @@
 export const API_URL = "https://lqh1wsct-8000.asse.devtunnels.ms/";
 
-// Every backend route lives here. Edit these to match your API.
 export const PATHS = {
-  login: "api/auth/login/",
-  register: "api/auth/register/",
-  users: "api/users/",
-  user: (id) => `api/users/${id}/`,
-  blogs: "api/blogs/",
-  blog: (id) => `api/blogs/${id}/`,
+
 };
 
 export const session = {
@@ -40,7 +34,7 @@ export async function api(path, { method = "GET", body } = {}) {
     body: isForm ? body : body && JSON.stringify(body),
   });
 
-  // Expired or invalid token: send the user back to login
+  // toejn
   if (res.status === 401 && token) {
     session.clear();
     window.location.assign("/Auth");
