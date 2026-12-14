@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #b4332b;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-neutral-900 antialiased;
+  }
+  h1 {
+    @apply text-2xl font-bold;
+  }
+  h2 {
+    @apply text-lg font-semibold;
+  }
+  button {
+    @apply cursor-pointer;
+  }
+}
+
+@utility btn {
+  @apply rounded bg-accent px-4 py-2 text-sm font-medium text-white hover:opacity-90 disabled:opacity-50;
+}
+
+@utility input {
+  @apply mt-1 w-full rounded border border-neutral-300 px-3 py-2 text-sm outline-none focus:border-accent;
+}
